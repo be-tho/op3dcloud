@@ -119,7 +119,17 @@ export default function CreatePatient() {
 		try {
 			console.log("Enviando...");
 			console.log(values);
-			await createPatient(values);
+			await createPatient({
+				...values,
+				id_client: "70b49cca-5bc5-44aa-8231-2db7d66fbcaa",
+				expiration: "2025-08-12",
+				status_files: "null",
+				case_status: "En proceso",
+				notes: "null",
+				observations: "null",
+				status: "En proceso",
+				id_planner: "4650b242-d5a8-4b03-a2be-df4766b739b4",
+			});
 
 			navigate("/", {
 				state: {
